@@ -105,7 +105,7 @@
         <p class="cch-card__quote"><span data-v="uffici">«Le decisioni importanti si prendono seduti allo stesso tavolo.»</span><span data-v="casa">«Tra un’idea e la sua realizzazione ci sono persone capaci di darle forma.»</span></p>
         <p class="cch-card__note"><span data-v="uffici">In sede dal lunedì al venerdì e il sabato mattina: il progetto si guarda insieme, prima di cominciare.</span><span data-v="casa">9 persone in ufficio seguono progetto, preventivi, pratiche e rapporto con il cliente.</span></p>
       </div>
-      <div class="cch-card cch-card--final" data-in="11.4" data-out="99" data-t-uffici="11.4 99" data-t-casa="10.15 99" data-hold="end" data-side="l">
+      <div class="cch-card cch-card--final" data-in="11.4" data-out="99" data-t-uffici="11.4 99" data-t-casa="10.15 99" data-hold="end" data-side="r" data-s-uffici="r" data-s-casa="l">
         <p class="cch-card__pre"><span data-v="uffici">Il valore dell’edilizia.</span><span data-v="casa">Ogni progetto è un nuovo inizio.</span></p>
         <p class="cch-card__quote"><span data-v="uffici">Ora tocca al tuo progetto.</span><span data-v="casa">Benvenuti in Conti e Conti.</span></p>
       </div>
@@ -423,7 +423,7 @@ function lay(){if(!mq.matches){P.forEach(function(p){['left','top','width'].forE
 P.forEach(function(p){var r=p.dataset.r,w=Math.round(base*(.72+rnd()*.5)),best=null,bo=1e18;for(var t=0;t<600;t++){if(t&&t%150===0)w=Math.round(w*.9);var h=w,x=rnd()*Math.max(0,W-w),y=rnd()*Math.max(0,H-h),o=0;boxes.forEach(function(b){var s=b.r===r?pad:0,ix=Math.max(0,Math.min(x+w,b.x+b.w+s)-Math.max(x,b.x-s)),iy=Math.max(0,Math.min(y+h,b.y+b.h+s)-Math.max(y,b.y-s));o+=ix*iy*(s?1e6:1)});if(o<bo){bo=o;best={x:x,y:y,w:w,h:h,r:r}}if(o===0)break}boxes.push(best);p.style.setProperty('left',best.x.toFixed(0)+'px','important');p.style.setProperty('top',best.y.toFixed(0)+'px','important');p.style.setProperty('width',best.w+'px','important')});seed=s0}
 var rt=0;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(lay,150)});lay()})();</script>
 <script src="mockup-a3.js"></script>
-<script src="hero-a.js?v=7"></script>
+<script src="hero-a.js?v=8"></script>
 <script>try{localStorage.setItem("cc-home","a")}catch(e){}</script>
 <script src="mk-schede-data.js?v=8"></script><script src="mk-schede.js?v=9"></script>
 <script src="mk-articoli-data.js?v=2"></script><script src="mk-articoli.js?v=4"></script>

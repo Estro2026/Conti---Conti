@@ -60,7 +60,7 @@
     if (!btn) { load(CFG.video); return; }
     var name = btn.dataset.hv;
     [].forEach.call(sw.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-    cards.forEach(function (el) { var t = (el.getAttribute('data-t-' + name) || '').split(' '); if (t.length === 2) { el.dataset.in = t[0]; el.dataset.out = t[1]; } });
+    cards.forEach(function (el) { var t = (el.getAttribute('data-t-' + name) || '').split(' '); if (t.length === 2) { el.dataset.in = t[0]; el.dataset.out = t[1]; } var sd = el.getAttribute('data-s-' + name); if (sd) el.dataset.side = sd; });
     CFG.video = btn.dataset.video; DUR = +btn.dataset.dur || DUR; kfKey = '';
     if (btn.dataset.poster) { v.poster = btn.dataset.poster; if (stage) stage.style.backgroundImage = 'url(' + btn.dataset.poster + ')'; }
     hero.setAttribute('data-hv', name);

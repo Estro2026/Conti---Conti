@@ -394,3 +394,6 @@ Fonte: Sara; contenuti da MATERIALE (sito attuale contieconti.it: sede di Lentat
 5 reception: «Le decisioni importanti si prendono seduti allo stesso tavolo.» / In sede dal lunedì al venerdì e il sabato mattina: il progetto si guarda insieme, prima di cominciare.
 6 monitor (sul monitor c'è già "Benvenuti in Conti e Conti"): Il valore dell'edilizia. / Ora tocca al tuo progetto.
 Etichetta in basso: "Entra in sede" (Casa: "Entra in casa"). File: home-a.html, hero-a.css v6.
+
+### 134 - 2026-11-30 · mockup · Home A, hero Uffici: frase finale senza sovrapposizione
+Fonte: Sara. La frase finale ("Il valore dell'edilizia. Ora tocca al tuo progetto.") si sovrapponeva al testo sul monitor del video ("Benvenuti in Conti e Conti", a sinistra). Nella versione Uffici ora sta a destra: completa l'alternanza sinistra/destra delle frasi (s, d, s, d, s, d) e non tocca il testo del video. Versione Casa invariata (a sinistra). Su telefono le frasi restano in basso a tutta larghezza; il testo del monitor e fuori dall'inquadratura. hero-a.js v8 (lato della frase per versione: data-s-uffici / data-s-casa).
