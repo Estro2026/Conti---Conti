@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="hero-a.css?v=4">
+<link rel="stylesheet" href="hero-a.css?v=6">
 <link rel="stylesheet" href="mockup-a3.css">
 <link rel="stylesheet" href="home-v2.css">
 <link rel="stylesheet" href="home-v4.css">
@@ -65,9 +65,9 @@
 <main id="main">
 
 <!-- 1. HERO (pacchetto "hero a", Sara): video che avanza e torna indietro con lo scroll, frasi sovrapposte con sosta. Stili e script in hero-a.css / hero-a.js (prefisso .cch-) -->
-<section class="cch-hero" data-cch-hero data-video="video/hero-a-scrub.mp4">
+<section class="cch-hero" data-cch-hero data-hv="uffici" data-video="video/hero-uffici-scrub.mp4">
   <div class="cch-hero__stage">
-    <video class="cch-hero__video" poster="img/hero-a-poster.jpg" muted playsinline preload="auto" tabindex="-1" aria-hidden="true"></video>
+    <video class="cch-hero__video" poster="img/hero-uffici-poster.jpg" muted playsinline preload="auto" tabindex="-1" aria-hidden="true"></video>
     <div class="cch-hero__scrim" aria-hidden="true"></div>
 
     <div class="cch-hero__intro">
@@ -85,35 +85,37 @@
 
     <!-- Frasi: data-in / data-out = secondi del video; data-side = l | r; data-hold="end" = sosta sull'ultimo fotogramma -->
     <div class="cch-cards">
-      <div class="cch-card" data-in="0.55" data-out="1.75" data-side="l">
-        <p class="cch-card__quote">«Ogni luogo che costruiamo entra nella vita di qualcuno. La nostra responsabilità comincia da qui.»</p>
-        <p class="cch-card__note">26 muratori e carpentieri interni: le stesse mani dalle fondazioni alla consegna.</p>
+      <div class="cch-card" data-in="0.55" data-out="1.85" data-t-uffici="0.55 1.85" data-t-casa="0.55 1.75" data-side="l">
+        <p class="cch-card__quote"><span data-v="uffici">«Ogni cantiere comincia qui, molto prima del primo scavo.»</span><span data-v="casa">«Ogni luogo che costruiamo entra nella vita di qualcuno. La nostra responsabilità comincia da qui.»</span></p>
+        <p class="cch-card__note"><span data-v="uffici">La sede è a Lentate sul Seveso, in via Nazionale dei Giovi: qui lavorano le persone che seguono ogni cantiere dall’ufficio.</span><span data-v="casa">26 muratori e carpentieri interni: le stesse mani dalle fondazioni alla consegna.</span></p>
       </div>
-      <div class="cch-card" data-in="2.0" data-out="3.3" data-side="r">
-        <p class="cch-card__quote">«La qualità di un’opera si riconosce nell’insieme. E si costruisce un dettaglio alla volta.»</p>
-        <p class="cch-card__note">8 tecnici di cantiere controllano ogni giorno tracciamenti, quote e sicurezza.</p>
+      <div class="cch-card" data-in="2.2" data-out="3.6" data-t-uffici="2.2 3.6" data-t-casa="2.0 3.3" data-side="r">
+        <p class="cch-card__quote"><span data-v="uffici">«Si entra con un’idea, a volte con un disegno. Si esce con dei numeri chiari.»</span><span data-v="casa">«La qualità di un’opera si riconosce nell’insieme. E si costruisce un dettaglio alla volta.»</span></p>
+        <p class="cch-card__note"><span data-v="uffici">Chi prepara i preventivi verifica i disegni con te o con il tuo progettista e stima ogni voce del computo metrico.</span><span data-v="casa">8 tecnici di cantiere controllano ogni giorno tracciamenti, quote e sicurezza.</span></p>
       </div>
-      <div class="cch-card" data-in="3.7" data-out="5.2" data-side="l">
-        <p class="cch-card__quote">«Ciò che resta nascosto sostiene ciò che vediamo. È lì che la cura fa la differenza.»</p>
-        <p class="cch-card__note">I responsabili di cantiere coordinano le opere e verificano qualità, tempi e costi.</p>
+      <div class="cch-card" data-in="3.9" data-out="5.7" data-t-uffici="3.9 5.7" data-t-casa="3.7 5.2" data-side="l">
+        <p class="cch-card__quote"><span data-v="uffici">«Ogni fase ha il suo momento. Qualcuno deve conoscerli tutti.»</span><span data-v="casa">«Ciò che resta nascosto sostiene ciò che vediamo. È lì che la cura fa la differenza.»</span></p>
+        <p class="cch-card__note"><span data-v="uffici">L’ufficio tecnico pianifica le squadre e segue ogni commessa, fase dopo fase, accanto al cliente.</span><span data-v="casa">I responsabili di cantiere coordinano le opere e verificano qualità, tempi e costi.</span></p>
       </div>
-      <div class="cch-card" data-in="5.7" data-out="7.6" data-side="r">
-        <p class="cch-card__quote">«Un progetto diventa un luogo quando accoglie la vita delle persone.»</p>
-        <p class="cch-card__note">Dal 1987 un’impresa che risponde direttamente di tempi, prezzi e risultato.</p>
+      <div class="cch-card" data-in="6.4" data-out="7.6" data-t-uffici="6.4 7.6" data-t-casa="5.7 7.6" data-side="r">
+        <p class="cch-card__quote"><span data-v="uffici">«I materiali giusti, nel cantiere giusto, il giorno giusto.»</span><span data-v="casa">«Un progetto diventa un luogo quando accoglie la vita delle persone.»</span></p>
+        <p class="cch-card__note"><span data-v="uffici">Acquisti e logistica scelgono fornitori di qualità e gestiscono mezzi e attrezzature dell’impresa.</span><span data-v="casa">Dal 1987 un’impresa che risponde direttamente di tempi, prezzi e risultato.</span></p>
       </div>
-      <div class="cch-card" data-in="8.2" data-out="9.75" data-side="l">
-        <p class="cch-card__quote">«Tra un’idea e la sua realizzazione ci sono persone capaci di darle forma.»</p>
-        <p class="cch-card__note">9 persone in ufficio seguono progetto, preventivi, pratiche e rapporto con il cliente.</p>
+      <div class="cch-card" data-in="7.9" data-out="9.9" data-t-uffici="7.9 9.9" data-t-casa="8.2 9.75" data-side="l">
+        <p class="cch-card__quote"><span data-v="uffici">«Le decisioni importanti si prendono seduti allo stesso tavolo.»</span><span data-v="casa">«Tra un’idea e la sua realizzazione ci sono persone capaci di darle forma.»</span></p>
+        <p class="cch-card__note"><span data-v="uffici">In sede dal lunedì al venerdì e il sabato mattina: il progetto si guarda insieme, prima di cominciare.</span><span data-v="casa">9 persone in ufficio seguono progetto, preventivi, pratiche e rapporto con il cliente.</span></p>
       </div>
-      <div class="cch-card cch-card--final" data-in="10.15" data-out="99" data-hold="end" data-side="l">
-        <p class="cch-card__pre">Ogni progetto è un nuovo inizio.</p>
-        <p class="cch-card__quote">Benvenuti in Conti e Conti.</p>
+      <div class="cch-card cch-card--final" data-in="11.4" data-out="99" data-t-uffici="11.4 99" data-t-casa="10.15 99" data-hold="end" data-side="l">
+        <p class="cch-card__pre"><span data-v="uffici">Il valore dell’edilizia.</span><span data-v="casa">Ogni progetto è un nuovo inizio.</span></p>
+        <p class="cch-card__quote"><span data-v="uffici">Ora tocca al tuo progetto.</span><span data-v="casa">Benvenuti in Conti e Conti.</span></p>
       </div>
     </div>
 
-    <div class="cch-hud" aria-hidden="true"><span>Entra in casa</span><i><b></b></i></div>
+    <div class="cch-hud" aria-hidden="true"><span><span data-v="uffici">Entra in sede</span><span data-v="casa">Entra in casa</span></span><i><b></b></i></div>
     <button class="cch-skip" type="button" aria-label="Salta l'introduzione e vai alla sezione successiva"><span class="cch-skip__t" aria-hidden="true">Salta l&rsquo;introduzione</span><span class="cch-skip__r" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 5.5v13l9-6.5-9-6.5zm10 0v13h2.4v-13H15z" fill="currentColor"/></svg></span></button>
     <div class="cch-veil" aria-hidden="true"></div>
+    <!-- istruzione 132: switcher tra le due versioni del video (Uffici = principale, Casa = video precedente) -->
+    <div class="cch-switch" role="group" aria-label="Versione del video della hero"><span>Video</span><button type="button" data-hv="uffici" data-video="video/hero-uffici-scrub.mp4" data-poster="img/hero-uffici-poster.jpg" data-dur="13.04" aria-pressed="true">Uffici</button><button type="button" data-hv="casa" data-video="video/hero-a-scrub.mp4" data-poster="img/hero-a-poster.jpg" data-dur="11.04" aria-pressed="false">Casa</button></div>
   </div>
 </section>
 
@@ -421,7 +423,7 @@ function lay(){if(!mq.matches){P.forEach(function(p){['left','top','width'].forE
 P.forEach(function(p){var r=p.dataset.r,w=Math.round(base*(.72+rnd()*.5)),best=null,bo=1e18;for(var t=0;t<600;t++){if(t&&t%150===0)w=Math.round(w*.9);var h=w,x=rnd()*Math.max(0,W-w),y=rnd()*Math.max(0,H-h),o=0;boxes.forEach(function(b){var s=b.r===r?pad:0,ix=Math.max(0,Math.min(x+w,b.x+b.w+s)-Math.max(x,b.x-s)),iy=Math.max(0,Math.min(y+h,b.y+b.h+s)-Math.max(y,b.y-s));o+=ix*iy*(s?1e6:1)});if(o<bo){bo=o;best={x:x,y:y,w:w,h:h,r:r}}if(o===0)break}boxes.push(best);p.style.setProperty('left',best.x.toFixed(0)+'px','important');p.style.setProperty('top',best.y.toFixed(0)+'px','important');p.style.setProperty('width',best.w+'px','important')});seed=s0}
 var rt=0;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(lay,150)});lay()})();</script>
 <script src="mockup-a3.js"></script>
-<script src="hero-a.js?v=6"></script>
+<script src="hero-a.js?v=7"></script>
 <script>try{localStorage.setItem("cc-home","a")}catch(e){}</script>
 <script src="mk-schede-data.js?v=8"></script><script src="mk-schede.js?v=9"></script>
 <script src="mk-articoli-data.js?v=2"></script><script src="mk-articoli.js?v=4"></script>

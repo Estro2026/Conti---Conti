@@ -1,6 +1,6 @@
 # Registro sito web — Conti & Conti
 
-**Ultimo aggiornamento: 23/11/2026, 16:48** · fonte: Basecamp, solo la parte sito web del progetto · 00, 03, 04, 05 si rigenerano da Basecamp; 01, 02 e 99 sono la sintesi (da verificare dal PM).
+**Ultimo aggiornamento: 30/11/2026, 08:53** · fonte: Basecamp, solo la parte sito web del progetto · 00, 03, 04, 05 si rigenerano da Basecamp; 01, 02 e 99 sono la sintesi (da verificare dal PM).
 Consegne e nuove informazioni vanno sempre su Basecamp, da cui si aggiorna questo file. Mai password in questo file.
 
 ## 00_Panoramica
@@ -8,25 +8,29 @@ Consegne e nuove informazioni vanno sempre su Basecamp, da cui si aggiorna quest
 - Avviato: 22/09/2026
 - Team: Alberto (Team Leader & Marketing Strategist), Stefano Marenda (Amministrazione & Business Controller), Bardo (Web Design \ Ux Interface), Alessia Pala (Art Director & Graphic Designer), Emma Dal Porto (Project Manager & Web Consultant), Andrea (Copywriter & SMM), Sara Emara (UX/UI), Marco Manzella (Administration & Accountability), azzurra (emma's assistant)
 - Cliente: Susanna Conti Cavallaro (Marketing Manager)
-- To-do aperti: 9 · prossime scadenze: 23/11 Realizzazione Mockup; 25/11 Approvazione Mockup Completo; 11/01 Sviluppo & Realizzazione sito Web; 11/01 On Line; 11/01 Privacy Policy e Cookie Policy
+- To-do aperti: 6 · prossime scadenze: 01/12 Approvazione Mockup Completo; 04/12 Condivisione Mockup completo a sviluppo; 22/01 Sviluppo & Realizzazione sito Web; 22/01 On Line; 22/01 Privacy Policy e Cookie Policy
 
 ## 01_Scheda_sito
 **Progetto:** Conti & Conti (solo sito web)
 - **Piattaforma/CMS:** WordPress. Sito attuale su template preconfezionato del 2021. Nuovo sito: WordPress + Elementor Pro, con plugin base (SEO, GDPR, sicurezza, performance).
 - **Dominio:** contieconti.it. Gestore del dominio: da verificare.
 - **Hosting/server:** attuale: da verificare (Bardo indica register.it; sul Basecamp compare un pannello Aruba cPanel, da verificare). PHP attuale 8.0, da aggiornare prima della migrazione. Nuovo sito: sviluppo sul server Estro, poi migrazione (il piano attuale non regge spazio e numero di database, 29/09).
-- **Stato:** sviluppo in fase di mockup. Wireframe consegnato 19/10, feedback ricevuti 05/11. Mockup homepage (versione A) in consegna 23/11 (19/11). Go-live previsto a fine dicembre / inizio gennaio (30/09).
+- **Stato:** sviluppo in fase di mockup. Wireframe consegnato 19/10, feedback ricevuti 05/11. Mockup homepage (versione A) consegnato 23/11 (19/11); link condiviso al cliente 24/11, mockup con video hero ancora mancante (24/11). Presentazione mockup in call lunedì 30/11 ore 15:00-15:30 (24/11). Go-live previsto a fine dicembre / inizio gennaio (30/09).
 - **Pagine e sezioni principali:**
   - Home: hero con video (storyboard in valutazione, 23/11), sezione "Una squadra, tante competenze", realizzazioni, certificazioni, loghi clienti (13), tre progetti in evidenza.
   - Impresa: hero con timeline a 6 immagini, sede aziendale al posto della casa (richiesta titolare, 05/11).
-  - Realizzazioni: 8 categorie di cantieri.
+  - Realizzazioni: 8 categorie di cantieri. Hero da arricchire con altre immagini (23/11).
   - Residenze in vendita: cantieri Solarium, Paradiso, Domus 54, via Diaz; immobili Casa MJO, Ceresio 7, Villa Lugarna, BDC Monza. Ogni scheda ha un modulo di contatto dedicato.
-  - Certificazioni: incluse le certificazioni aggiornate e i bollini Cassa Edile storici (30/10).
+  - Certificazioni: incluse le certificazioni aggiornate e i bollini Cassa Edile storici (30/10). Da confermare: Cassa Edile 2024, 2025, 2026; SOA classifica IV bis, categorie e scadenza (23/11).
   - Portfolio: loghi clienti (13) e progetti in evidenza.
+  - Blog/articoli: pagina articolo in evidenza con immagine aggiuntiva da fornire (23/11).
   - Contatti e footer (logo "Conti e Conti", senza &).
   - Servizi: proposta di rimozione, da confermare.
+  - Sezione Prima/Dopo: rimossa in questa fase (23/11); il cliente può indicare immobili (preferibilmente palazzine) per reinserirla.
   - Post type esistenti: News, Certificati, Portfolio, Immobili in vendita.
-  - Immagini: placeholder da sostituire con materiale definitivo (19/11).
+  - Immagini: placeholder da sostituire con materiale definitivo (19/11). Mancano foto di Susanna Conti Cavallaro, Silvana Cavallaro (Risorse Umane), Cesare Meroni (Direttore di Cantiere) (23/11).
+  - FAQ: da controllare; testo della pagina "Lavora con noi" da definire con il cliente (23/11).
+  - Numeri da confermare: persone in aziende, cantieri l'anno, preventivi l'anno, tempi di risposta al form (23/11).
 - **Integrazioni:**
   - Modulo contatto: nome, email, telefono, messaggio (confermato 30/09).
   - Google Analytics e Search Console: accesso di Bardo aggiunto (30/09).
@@ -70,20 +74,23 @@ Consegne e nuove informazioni vanno sempre su Basecamp, da cui si aggiorna quest
 - 19/11 — Consegna testi SEO in Google Doc (Andrea). [link](https://docs.google.com/document/d/1FzEnooKOl6wo3_oejnTk4chIUrMPPXdn9A1uvdYb-qk/edit?usp=sharing)
 - 23/11 — Consegna mockup homepage A e richiesta materiali mancanti inviati insieme al mockup al cliente (Emma). [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10521651804)
 - 23/11 — Video hero: storyboard con sede principale e video di Susanna come filo conduttore, in attesa di approvazione prima della realizzazione (Alessia Pala). [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091874)
+- 23/11 — Sezione Prima/Dopo rimossa in questa fase; il cliente può indicare immobili (preferibilmente palazzine) per reinserirla (Sara Emara). [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10521651804)
+- 24/11 — Mockup condiviso al cliente; presentazione in call lunedì 30/11 ore 15:00-15:30 con feedback attesi in anticipo (Emma). [link](https://app.basecamp.com/4965236/buckets/48991218/messages/10541494113)
 
 ## 03_To-do_sito
-### Aperti (9)
-- [ ] Approvazione Wireframe · Sito Web AI › Wireframe · scade 05/11/2026 · Emma Dal Porto · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091853)
-- [ ] Check info mancanti · Sito Web AI › Mockup · scade 19/11/2026 · Alessia Pala, Sara Emara · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10521651804)
-- [ ] Stesura Testi in ottica SEO · Sito Web AI › Mockup · scade 19/11/2026 · Andrea · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10347357854)
-- [ ] Realizzazione Mockup · Sito Web AI › Mockup · scade 23/11/2026 · Alessia Pala, Sara Emara · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091874)
-- [ ] Approvazione Mockup Completo · Sito Web AI › Mockup · scade 25/11/2026 · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091867)
-- [ ] Sviluppo & Realizzazione sito Web · Sito Web AI › Sviluppo · scade 11/01/2027 · Bardo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091906)
-- [ ] On Line · Sito Web AI › Sviluppo · scade 11/01/2027 · Bardo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091923)
-- [ ] Privacy Policy e Cookie Policy · Sito Web AI › Sviluppo · scade 11/01/2027 · Bardo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091935)
-- [ ] Ottimizzazione Tecnica SEO Finale · Sito Web AI › Sviluppo · scade 11/01/2027 · Bardo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091896)
+### Aperti (6)
+- [ ] Approvazione Mockup Completo · Sito Web AI › Mockup · scade 01/12/2026 · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091867)
+- [ ] Condivisione Mockup completo a sviluppo · Sito Web AI › Mockup · scade 04/12/2026 · Alessia Pala, Andrea, Sara Emara · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10541566728)
+- [ ] Sviluppo & Realizzazione sito Web · Sito Web AI › Sviluppo · scade 22/01/2027 · Bardo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091906)
+- [ ] On Line · Sito Web AI › Sviluppo · scade 22/01/2027 · Bardo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091923)
+- [ ] Privacy Policy e Cookie Policy · Sito Web AI › Sviluppo · scade 22/01/2027 · Bardo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091935)
+- [ ] Ottimizzazione Tecnica SEO Finale · Sito Web AI › Sviluppo · scade 22/01/2027 · Bardo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091896)
 
-### Completati negli ultimi 90 giorni (9)
+### Completati negli ultimi 90 giorni (13)
+- [x] Realizzazione Mockup · Sito Web AI › Mockup · scade 23/11/2026 · Alessia Pala, Sara Emara · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091874)
+- [x] Stesura Testi in ottica SEO · Sito Web AI › Mockup · scade 19/11/2026 · Andrea · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10347357854)
+- [x] Approvazione Wireframe · Sito Web AI › Wireframe · scade 05/11/2026 · Emma Dal Porto · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091853)
+- [x] Check info mancanti · Sito Web AI › Mockup · scade 19/11/2026 · Alessia Pala, Sara Emara · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10521651804)
 - [x] Check feedback + idea video ai · Sito Web AI › Mockup · scade 09/11/2026 · Alessia Pala, Sara Emara · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10480670866)
 - [x] Check tecnico infrastruttura: Hosting \ Database \ Staging \ email · Sito Web AI › Organizzazione Preliminare · scade 03/11/2026 · Bardo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091766)
 - [x] Prompt + Wireframe · Sito Web AI › Wireframe · scade 19/10/2026 · Alessia Pala, Sara Emara · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091847)
@@ -104,15 +111,12 @@ Consegne e nuove informazioni vanno sempre su Basecamp, da cui si aggiorna quest
 —
 
 ### Scadenze dei to-do aperti
-- 05/11/2026 ⚠️ scaduto — Approvazione Wireframe (Emma Dal Porto) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091853)
-- 19/11/2026 ⚠️ scaduto — Check info mancanti (Alessia Pala, Sara Emara) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10521651804)
-- 19/11/2026 ⚠️ scaduto — Stesura Testi in ottica SEO (Andrea) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10347357854)
-- 23/11/2026 — Realizzazione Mockup (Alessia Pala, Sara Emara) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091874)
-- 25/11/2026 — Approvazione Mockup Completo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091867)
-- 11/01/2027 — Sviluppo & Realizzazione sito Web (Bardo) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091906)
-- 11/01/2027 — On Line (Bardo) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091923)
-- 11/01/2027 — Privacy Policy e Cookie Policy (Bardo) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091935)
-- 11/01/2027 — Ottimizzazione Tecnica SEO Finale (Bardo) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091896)
+- 01/12/2026 — Approvazione Mockup Completo · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091867)
+- 04/12/2026 — Condivisione Mockup completo a sviluppo (Alessia Pala, Andrea, Sara Emara) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10541566728)
+- 22/01/2027 — Sviluppo & Realizzazione sito Web (Bardo) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091906)
+- 22/01/2027 — On Line (Bardo) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091923)
+- 22/01/2027 — Privacy Policy e Cookie Policy (Bardo) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091935)
+- 22/01/2027 — Ottimizzazione Tecnica SEO Finale (Bardo) · [link](https://app.basecamp.com/4965236/buckets/48991218/todos/10329091896)
 
 ## 99_Storico
-- ~~27/10 — Presentazione wireframe e mockup al cliente: lunedì 02/11 (Emma)~~ SUPERATA il 28/10
+—

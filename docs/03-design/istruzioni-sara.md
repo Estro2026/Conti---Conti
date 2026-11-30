@@ -381,3 +381,16 @@ Titolo e riquadro erano due blocchi assoluti indipendenti e su alcune altezze/la
 
 ### 131 - Mobile: schede progetto, hero tutta visibile
 La cornice della hero era alta 100vh: su telefono supera l'area visibile (barra del browser) e il testo in basso restava fuori schermo. Ora 100svh e testo con margine dal fondo (con safe-area). Misurato a 375x667: testo da 411 a 640 px, hero 667 px. mk-fixes.css v29.
+
+### 132 - 2026-11-30 · mockup · Home A, hero: switcher tra due video
+Fonte: CLIENTE/Sara (video assets/contieconti_herouffici-5mb.mp4). Versione principale all'apertura: Uffici (nuovo video); seconda: Casa (video precedente). Stessa logica di scroll e soste; testi invariati, tempi delle frasi riallineati alle fasi del nuovo video (esterno 0-2 s, ingresso 2-3, ascensore 3-6, interno ascensore 6,5-7,5, reception 8-10, scrivania e monitor 11-13). Video ricodificato per lo scrub (8 bit, fotogramma chiave ogni 2): video/hero-uffici-scrub.mp4 (14,7 MB), locandina img/hero-uffici-poster.jpg. Link diretto alla versione Casa: home-a.html?hero=casa. File: home-a.html, hero-a.js v7, hero-a.css v5. Da valutare: sul monitor finale del nuovo video compare gia "Benvenuti in Conti e Conti", uguale alla frase finale sovrapposta; etichetta "Entra in casa" lasciata invariata.
+
+### 133 - 2026-11-30 · mockup · Home A, hero versione Uffici: testi adattati al video
+Fonte: Sara; contenuti da MATERIALE (sito attuale contieconti.it: sede di Lentate sul Seveso in via Nazionale dei Giovi 169, orari, organizzazione Preventivazione / Tecnico / Acquisti / Logistica). Stato: PROPOSTA (copy da approvare). Solo versione Uffici; la versione Casa resta invariata. Non ripetono numeri e frasi già presenti nella hero e nella Home (26/8/9 persone, 1987, 180 cantieri, senza agenzie).
+1 esterno: «Ogni cantiere comincia qui, molto prima del primo scavo.» / La sede è a Lentate sul Seveso, in via Nazionale dei Giovi: qui lavorano le persone che seguono ogni cantiere dall'ufficio.
+2 ingresso: «Si entra con un'idea, a volte con un disegno. Si esce con dei numeri chiari.» / Chi prepara i preventivi verifica i disegni con te o con il tuo progettista e stima ogni voce del computo metrico.
+3 ascensore: «Ogni fase ha il suo momento. Qualcuno deve conoscerli tutti.» / L'ufficio tecnico pianifica le squadre e segue ogni commessa, fase dopo fase, accanto al cliente.
+4 interno ascensore: «I materiali giusti, nel cantiere giusto, il giorno giusto.» / Acquisti e logistica scelgono fornitori di qualità e gestiscono mezzi e attrezzature dell'impresa.
+5 reception: «Le decisioni importanti si prendono seduti allo stesso tavolo.» / In sede dal lunedì al venerdì e il sabato mattina: il progetto si guarda insieme, prima di cominciare.
+6 monitor (sul monitor c'è già "Benvenuti in Conti e Conti"): Il valore dell'edilizia. / Ora tocca al tuo progetto.
+Etichetta in basso: "Entra in sede" (Casa: "Entra in casa"). File: home-a.html, hero-a.css v6.

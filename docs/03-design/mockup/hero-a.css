@@ -87,3 +87,14 @@
 
 /* Se il video non parte (codec, risparmio energetico, rete) resta il primo fotogramma al posto del vuoto */
 .cch-hero__stage{background:#1a1a1a url(img/hero-a-poster.jpg) 50% 50%/cover no-repeat}
+
+/* istruzione 132: switcher tra le due versioni del video della hero (Uffici / Casa) */
+.cch-switch{position:absolute;z-index:6;top:calc(var(--nav-h,84px) + 14px);right:max(16px,calc((100% - 1280px) / 2));display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(14,14,15,.55);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(255,255,255,.18);font:500 12px/1 Inter,system-ui,sans-serif;color:#fff}
+.cch-switch span{padding:0 8px 0 10px;color:rgba(255,255,255,.65);letter-spacing:.08em;text-transform:uppercase;font-size:10px}
+.cch-switch button{min-height:32px;min-width:44px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:#fff;font:inherit;cursor:pointer;transition:background .25s,color .25s}
+.cch-switch button:hover{background:rgba(255,255,255,.14)}
+.cch-switch button[aria-pressed="true"]{background:#fff;color:#151517}
+.cch-switch button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (max-width:900px){.cch-switch{top:calc(var(--nav-h,68px) + 10px);right:16px}.cch-switch button{min-height:36px}}
+/* istruzione 133: testi della hero per versione (Uffici / Casa) */
+.cch-hero[data-hv="uffici"] [data-v="casa"],.cch-hero[data-hv="casa"] [data-v="uffici"]{display:none}
